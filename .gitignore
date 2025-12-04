@@ -1,4 +1,6 @@
 build.sh
 *.input
+
+# OS or Editor-specific files
 .DS_store
-*/.idea/*
+*.idea/
