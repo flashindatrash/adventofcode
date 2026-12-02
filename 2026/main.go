@@ -22,10 +22,10 @@ func main() {
 	data := string(input)
 
 	switch day + part {
-	case "01a":
-		day01a(data)
-	case "01b":
-		day01b(data)
+	case "01a": day01a(data)
+	case "01b": day01b(data)
+	case "02a": day02a(data)
+	case "02b": day02b(data)
 	default:
 		fmt.Println("Day not found")
 	}
